@@ -4,9 +4,9 @@
 * 팀원 : 김진영, 박승지, 반현빈, 오성은, 오은현, 윤정환, 황유진<br><br><br>
 
 # 개발환경
-* MacBook Air (M1, 2020)
-* OpenJDK 11
-* Spring Tool Suite 4.14.0
+* Windows 10
+* JAVA 8
+* Spring Tool Suite 4.10
 * Tomcat 8.5
 * MySQL Workbench 8.0.19<br><br><br>
 
