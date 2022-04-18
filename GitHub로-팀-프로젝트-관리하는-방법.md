@@ -21,7 +21,7 @@ cd 아까 복사한 폴더 경로
 * 이제 아까전에 `fork`했던 레포지토리로 다시 돌아간다.
 
 <p align="center"><img src="https://miro7923.github.io/assets/images/gitClone1.png" width="600"></p>
-* `fork` 되었으면 내 로컬 컴퓨터로 다운받아야 한다.
+* `fork` 되었으면 내 로컬 컴퓨터로 다운받아야 한다.<br>
 * 초록색 `Code` 버튼을 클릭하면 이 레포지토리의 주소를 볼 수 있다.
 
 <p align="center"><img src="https://miro7923.github.io/assets/images/gitClone2.png" width="500"></p>
