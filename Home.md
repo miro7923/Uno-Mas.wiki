@@ -1,1 +1,2 @@
-Welcome to the uno-mas wiki!
+# 반갑습니다!
+# 프로젝트 Uno más 개발 기록 페이지입니다. 😄
